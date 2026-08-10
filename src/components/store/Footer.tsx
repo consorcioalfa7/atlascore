@@ -25,6 +25,9 @@ const legalLinks = [
   },
   { label: 'Termos e Condições', href: '/termos', external: false },
   { label: 'Política de Cookies', href: '/cookies', external: false },
+  { label: 'Política de Reembolso', href: '/reembolso', external: false },
+  { label: 'Garantia', href: '/garantia', external: false },
+  { label: 'Resolução Alternativa de Litígios', href: '/resolucao', external: false },
   {
     label: 'Livro de Reclamações Digital',
     href: 'https://www.livroreclamacoes.pt/Inicio',
